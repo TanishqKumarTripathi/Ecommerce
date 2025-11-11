@@ -1,0 +1,190 @@
+.container {
+  min-height: 100vh;
+  padding-bottom: 40px;
+}
+
+.content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.backButton {
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.productCard {
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+
+.productLayout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 40px;
+  align-items: center;
+}
+
+.imageContainer {
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+}
+
+.productImage {
+  width: 100%;
+  max-width: 300px;
+  height: 300px;
+  object-fit: contain;
+}
+
+.productInfo {
+  /* No specific styles needed, content flows naturally */
+}
+
+.categoryBadge {
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.productTitle {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  line-height: 1.3;
+}
+
+.priceSection {
+  margin-bottom: 20px;
+}
+
+.currentPrice {
+  font-size: 36px;
+  font-weight: bold;
+  color: #e74c3c;
+}
+
+.originalPrice {
+  font-size: 18px;
+  text-decoration: line-through;
+  margin-left: 10px;
+}
+
+.discountBadge {
+  background-color: #28a745;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-left: 10px;
+}
+
+.ratingSection {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+.stars {
+  color: #f39c12;
+  margin-right: 8px;
+}
+
+.ratingValue {
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+.reviewCount {
+  /* Color will be set dynamically */
+}
+
+.description {
+  line-height: 1.6;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.quantitySection {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.quantityControls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quantityLabel {
+  font-weight: 600;
+}
+
+.quantityBtn {
+  padding: 8px 12px;
+  border: 1px solid;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.quantityDisplay {
+  padding: 8px 16px;
+  border: 1px solid;
+  border-radius: 4px;
+  min-width: 50px;
+  text-align: center;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 15px;
+}
+
+.addToCartBtn {
+  padding: 15px 30px;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  flex: 1;
+}
+
+.buyNowBtn {
+  padding: 15px 30px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+  font-size: 18px;
+  min-height: 100vh;
+}
